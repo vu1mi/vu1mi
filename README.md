@@ -62,7 +62,7 @@ Night     : 🔥🔥🔥🔥🔥 (peak game time)
 
 ## 📫 Contact Me
 
-* 📧 Email: [your_email_here@gmail.com](mailto:your_email_here@gmail.com)
+* 📧 Email: phamthanhvu045@gmail.com
 * 💋 **[Meeeee 💖](https://www.facebook.com/phamthanh.vu.182/?locale=vi_VN)** ✅
 
 
